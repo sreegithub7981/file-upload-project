@@ -25,4 +25,4 @@ jobs:
 
       - name: Verify Application
         run: |
-          python -m py_compile main.py
+          python -m pytest
